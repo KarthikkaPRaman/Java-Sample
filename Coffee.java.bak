@@ -1,0 +1,21 @@
+class Coffee 
+{
+	public static void main(String[] args) 
+	
+	{	
+		boolean Milk=false;
+		boolean espresso=true;
+		boolean Sugar=false;
+		boolean hotwater=true;
+{
+		if(Milk && Sugar && espresso && hotwater==true)
+		System.out.println("Perfect Coffee");
+
+else
+		{
+
+System.out.println("Simply Hotwater");
+
+}
+	}
+}}

@@ -1,0 +1,45 @@
+class Galaxy
+{
+{
+	Static int S20= 50000;
+	Static int S10= 60000;
+	Static int S10e= 70000;
+	
+}
+
+static void price()
+	{
+		System.out.println("Price of galaxy mobiles ");
+	}
+
+public static void main(String[] args) 
+	{
+		price();
+System.out.println(S20);
+System.out.println(S10);
+System.out.println(S10e);
+G1.buy1();
+G2.buy2();
+System.out.println(G2.S10);
+}
+
+
+	
+class G1
+{
+	static void buy1()
+	{
+		System.out.println(" To buy S20 ");
+	}
+}
+
+class G2
+{
+	static void buy2()
+	{
+		Static int S10= 60000;
+		System.out.println("To buy S10 ");
+	}
+}
+
+
